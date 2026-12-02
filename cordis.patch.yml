@@ -1,0 +1,3 @@
+- insert:
+    - id: lark-profiles
+      name: dsh-plugin-lark-profiles

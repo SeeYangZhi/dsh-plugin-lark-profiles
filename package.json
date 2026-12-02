@@ -1,0 +1,51 @@
+{
+  "name": "dsh-plugin-lark-profiles",
+  "version": "0.1.0",
+  "description": "A DeepSeek Harness settings page that lists every lark-cli profile (Lark and Feishu) and lets you choose the default one.",
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "lark",
+    "feishu",
+    "lark-cli"
+  ],
+  "license": "MIT",
+  "author": "Yang Zhi (https://github.com/SeeYangZhi)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SeeYangZhi/dsh-plugin-lark-profiles.git"
+  },
+  "homepage": "https://github.com/SeeYangZhi/dsh-plugin-lark-profiles#readme",
+  "bugs": "https://github.com/SeeYangZhi/dsh-plugin-lark-profiles/issues",
+  "type": "module",
+  "exports": {
+    ".": "./host.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "host.js",
+    "lark-cli.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-settings"
+      ]
+    }
+  }
+}

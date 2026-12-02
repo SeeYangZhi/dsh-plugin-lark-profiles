@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "飞书 / Lark Profile",
+    "description": "在“设置”中添加“Lark Profile”页面，列出本机 lark-cli 的全部 profile 及其品牌（飞书或 Lark）、App ID 和已登录用户，并可选择默认 profile。未指定 --profile 时，所有 Harness 和终端中的 lark-cli 都会使用默认 profile。需要已安装 lark-cli；profile 的添加和登录仍通过 lark-cli 完成。关闭插件只会移除该页面，不会改动 lark-cli。"
+  }
+}

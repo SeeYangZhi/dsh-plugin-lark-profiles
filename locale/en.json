@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Lark profiles",
+    "description": "Adds a \"Lark profiles\" page to Settings that lists every lark-cli profile on this machine with its brand (Lark or Feishu), App ID and signed-in user, and lets you choose the default. The default is the profile lark-cli uses when a command has no --profile, in every harness and terminal. Requires lark-cli to be installed; profiles are added and signed in with lark-cli itself. Turning the plugin off removes the page and leaves lark-cli unchanged."
+  }
+}
