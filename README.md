@@ -8,6 +8,8 @@ Feishu alike, and lets you choose which one is the default.
 It is for people who work across several Lark or Feishu organisations and want
 to see, and control, which one their agents act on.
 
+![The Lark profiles page in Settings, with profile names and App IDs masked](assets/screenshot-settings.png)
+
 ## What you get
 
 - One row per profile: name, brand (Lark or Feishu), App ID, and who is signed in.
